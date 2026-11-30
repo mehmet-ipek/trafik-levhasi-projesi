@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+core/__pycache__/
+yolo_dataset/
+goruntuislemedataset/Train/
+goruntuislemedataset/Meta/
+*.pyc
